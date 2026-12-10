@@ -12,7 +12,7 @@ different departments need different outputs from the same data:
 - Data generation and Reporting in CSV for downstream task --> Completed
 - Documentation and error handling --> Completed
 ## ToDos 
-- Expand with Notifications for teams on Slack or Discord
+- Expand with Notifications for teams on Slack or Discord --> Completed
 - Emailing reports to management
 - Alert on anomalies
 
