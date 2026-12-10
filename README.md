@@ -21,6 +21,8 @@ different departments need different outputs from the same data:
 ![n8n workflow](n8n-workflow.png)
 ![n8n workflow](json-graph.png)
 ![n8n workflow](workflow-diagram.png)
+![n8n workflow](customer_report.png)
+![n8n workflow](region_report.png)
 
 
 
