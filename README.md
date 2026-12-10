@@ -23,6 +23,7 @@ different departments need different outputs from the same data:
 ![n8n workflow](workflow-diagram.png)
 ![n8n workflow](customer_report.png)
 ![n8n workflow](regional_report.png)
+![n8n workflow](updated_slack.png)
 
 
 
